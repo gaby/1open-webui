@@ -12,9 +12,9 @@ pyotp==2.9.0
 qrcode==8.2
 bcrypt==5.0.0
 argon2-cffi==25.1.0
-PyJWT[crypto]==2.13.0
-authlib==1.7.2
-joserfc==1.7.4
+PyJWT[crypto]==2.15.0
+authlib==1.9.1
+joserfc==1.7.6
 
 requests==2.34.2
 regex==2026.5.9
@@ -58,7 +58,7 @@ transformers==5.5.4
 sentence-transformers==5.5.1
 accelerate==1.13.0
 setuptools==84.2.1 # torch from the PyTorch index otherwise installs an older setuptools with known CVEs
-datasets==4.0.0
+datasets==5.0.1
 pyarrow==20.0.0 # fix: pin pyarrow version to 20 for rpi compatibility #15897
 einops==0.8.2 
 
